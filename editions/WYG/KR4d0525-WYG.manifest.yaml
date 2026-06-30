@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR4d0525/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4d0525/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 鯨背吟集
+  date: '2015-08-25 00:13:06.682408'
+  source:
+    repository: kanripo
+    path: KR4d0525
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0525_000-WYG.yaml, hash: 'sha256:d8c3a8fea0f0c82dc5086a71dbfcc71771f678a5be544b47afaebe90e204facb'}
+  - {seq: 1, filename: KR4d0525_001-WYG.yaml, hash: 'sha256:ec275d050436153bd8fd44876ac47f58387df4ffafc0818e32297e9a8e8c839f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0525_000-WYG.markers.yaml, hash: 'sha256:f09c6baa183352dd18b952d6aadff4bc384aaf74f80252cfe54afa0bd35538ff'}
+  - {seq: 1, role: markers, filename: assets/KR4d0525_001-WYG.markers.yaml, hash: 'sha256:fb72780918841a47405a6647e0d84caf1d4e39283ddb0506972ebee71dd50b61'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0525_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 292
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0525_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 1205
+  label: 鯨背吟集
+  type: section
+  level: 1
+hash: sha256:2826b1fc389711597cd5f1f4f3ce094bb090555edffe835e6a7dadf918c0324a
