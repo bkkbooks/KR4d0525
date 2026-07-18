@@ -20,7 +20,7 @@ assets:
   - {seq: 0, filename: KR4d0525_000-WYG.yaml, hash: 'sha256:d8c3a8fea0f0c82dc5086a71dbfcc71771f678a5be544b47afaebe90e204facb'}
   - {seq: 1, filename: KR4d0525_001-WYG.yaml, hash: 'sha256:ec275d050436153bd8fd44876ac47f58387df4ffafc0818e32297e9a8e8c839f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4d0525_000-WYG.markers.yaml, hash: 'sha256:f09c6baa183352dd18b952d6aadff4bc384aaf74f80252cfe54afa0bd35538ff'}
+  - {seq: 0, role: markers, filename: assets/KR4d0525_000-WYG.markers.yaml, hash: 'sha256:f15e38df21c30c50dbca1bb99305efd4b5c25bd70040e17bdc65379de427763f'}
   - {seq: 1, role: markers, filename: assets/KR4d0525_001-WYG.markers.yaml, hash: 'sha256:fb72780918841a47405a6647e0d84caf1d4e39283ddb0506972ebee71dd50b61'}
 table_of_contents:
 - ref:
@@ -43,4 +43,4 @@ table_of_contents:
   label: 鯨背吟集
   type: section
   level: 1
-hash: sha256:2826b1fc389711597cd5f1f4f3ce094bb090555edffe835e6a7dadf918c0324a
+hash: sha256:75a94efaad59473fd517fd8fa2ea7449753a16a3b7b2989c52b692f55d7008a2
